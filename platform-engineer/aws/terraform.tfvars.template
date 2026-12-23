@@ -1,0 +1,15 @@
+# Your Humanitec Organization ID
+humanitec_org_id = "YOURVALUE"
+
+# The AWS region where to create resources, e.g. "eu-north-1"
+aws_region = "YOURVALUE"
+
+# The name of an existing EKS cluster to use as a management cluster
+# The cluster must be located in the AWS account set in the CLI
+# and in the region set via the "aws_region" variable
+# Comment out to create a temporary convenience cluster
+eks_cluster_name = "YOURVALUE"
+
+# Set to true if an IAM OIDC provider for "https://idtoken.humanitec.io" already exists in the AWS account
+# Check with: aws iam list-open-id-connect-providers
+humanitec_oidc_provider_exists = false
