@@ -1,0 +1,16 @@
+apiVersion: score.dev/v1b1
+
+metadata:
+  name: hello-quickstart
+
+service:
+  ports:
+    www:
+      port: 8080
+      targetPort: 8080
+
+containers:
+  hello-world:
+    image: .
+    variables:
+      OVERRIDE_MOTD: "Hello, Quickstart!"
