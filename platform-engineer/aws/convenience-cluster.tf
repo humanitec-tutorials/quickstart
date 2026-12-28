@@ -4,7 +4,7 @@
 locals {
   create_cluster = var.eks_cluster_name == null
   # Name of the EKS cluster to use: the existing one, or the convenience cluster
-  eks_cluster_name = local.create_cluster ? "humanitec-quickstart" : var.eks_cluster_name
+  eks_cluster_name = local.create_cluster ? "humanitec-quickstart-${local.object_suffix}" : var.eks_cluster_name
 }
 
 data "aws_availability_zones" "available" {
