@@ -1,0 +1,16 @@
+# Your Humanitec Organization ID
+humanitec_org_id = "YOURVALUE"
+
+# The ID of the Azure subscription where to create resources
+# Check with: az account show --query id
+azure_subscription_id = "YOURVALUE"
+
+# The Azure region where to create resources, e.g. "westeurope"
+azure_location = "YOURVALUE"
+
+# The name and resource group of an existing AKS cluster to use as a management cluster
+# The cluster must be located in the subscription set via the "azure_subscription_id" variable,
+# and have Microsoft Entra ID integration, the OIDC issuer, and Workload Identity enabled
+# Comment out both to create a temporary convenience cluster
+aks_cluster_name        = "YOURVALUE"
+aks_resource_group_name = "YOURVALUE"
