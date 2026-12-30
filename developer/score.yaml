@@ -14,3 +14,9 @@ containers:
     image: .
     variables:
       OVERRIDE_MOTD: "Hello, Quickstart!"
+#      OVERRIDE_POSTGRES: "postgres://${resources.db.username}:${resources.db.password}@${resources.db.host}:${resources.db.port}/${resources.db.name}"
+
+# Defines dependencies needed by the Workload
+#resources:
+#  db:
+#    type: postgres
