@@ -1,0 +1,13 @@
+# Your Humanitec Organization ID
+humanitec_org_id = "YOURVALUE"
+
+# The path of a kubeconfig file for accessing an existing Kubernetes cluster to use as a management cluster,
+# and optionally the context to use. If not set, the current context of the file is used
+# Your credentials in the kubeconfig must have cluster admin permissions.
+# The cluster must support the built-in signer "kubernetes.io/kube-apiserver-client" for client certificates,
+# which most clusters except the managed clusters of the large cloud providers do.
+# The Quickstart guide contains a test for the built-in signer.
+# 
+# Comment out both to create a temporary local convenience cluster using kind. Requires a running Docker daemon
+kubeconfig_path    = "YOURVALUE"
+kubeconfig_context = "YOURVALUE"
