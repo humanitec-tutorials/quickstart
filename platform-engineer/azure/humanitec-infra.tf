@@ -35,7 +35,7 @@ resource "kubernetes_namespace_v1" "agent" {
 # Set up the AKS cluster as an Orchestrator management cluster
 module "management_cluster" {
   source = "github.com/humanitec-tf-modules/k8s-management-cluster-aks?ref=feat-support-aks-automatic"
-  # ❌❌ TODO use module release supporting AKS Automatic once available
+  # ❌❌ TODO use module release supporting AKS Automatic once available (https://github.com/humanitec-tf-modules/k8s-management-cluster-aks/pull/2 is merged and a new release is cut)
   #source = "github.com/humanitec-tf-modules/k8s-management-cluster-aks?ref=v1.1.0"
   providers = {
     humanitec  = humanitec
