@@ -1,0 +1,18 @@
+# Your Humanitec Organization ID
+humanitec_org_id = "YOURVALUE"
+
+# The ID of the Google Cloud project where to create resources
+# Check with: gcloud config get project
+gcp_project_id = "YOURVALUE"
+
+# The Google Cloud region where to create resources, e.g. "europe-west3"
+gcp_region = "YOURVALUE"
+
+# The name and location of an existing GKE cluster to use as a management cluster
+# The location is the region of a regional cluster, or the zone of a zonal cluster
+# The cluster must be located in the project set via the "gcp_project_id" variable,
+# and have Workload Identity Federation for GKE enabled
+# Comment out both to create a temporary convenience cluster.
+# It uses the "default" VPC network of the project, which must exist
+gke_cluster_name     = "YOURVALUE"
+gke_cluster_location = "YOURVALUE"
